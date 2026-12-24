@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { packProgress } from './progress.ts';
 import { PACK_MCMETA } from './constants.ts';
 
-export async function updatePack(version: string, packGameVersion = version) {
+export async function updatePack(version: string) {
 
 	const percentage = packProgress();
 
@@ -16,7 +16,7 @@ export async function updatePack(version: string, packGameVersion = version) {
 			schema: 1,
 			pack_name: "GTNH Faithful x32",
 			pack_version: version,
-			pack_game_version: packGameVersion,
+			pack_game_version: "2.9.X",
 			source: {
 				type: "github_releases",
 				owner: "Ethryan",
